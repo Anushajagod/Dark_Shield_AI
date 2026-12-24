@@ -1,0 +1,6 @@
+{
+  "name": "DarkShield AI",
+  "description": "Audit Indian e-commerce sneaker listings against India's 13 CCPA 2023 Dark Patterns, counterfeit dupes, fake MRP anchoring, title-vs-spec mismatches, and review manipulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
